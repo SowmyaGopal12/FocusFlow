@@ -1,0 +1,283 @@
+[
+  {
+    "app_name": "Code",
+    "duration_seconds": 6.01,
+    "timestamp": "2026-01-08T13:43:03.921347",
+    "platform": "windows"
+  },
+  {
+    "app_name": "explorer",
+    "duration_seconds": 2.0,
+    "timestamp": "2026-01-08T13:43:07.979392",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 14.05,
+    "timestamp": "2026-01-08T13:43:24.083466",
+    "platform": "windows"
+  },
+  {
+    "app_name": "ApplicationFrameHost",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:43:28.149037",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 12.04,
+    "timestamp": "2026-01-08T13:43:42.257606",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 20.05,
+    "timestamp": "2026-01-08T13:44:04.327547",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Notepad",
+    "duration_seconds": 2.02,
+    "timestamp": "2026-01-08T13:44:08.400004",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:44:12.447108",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Notepad",
+    "duration_seconds": 6.03,
+    "timestamp": "2026-01-08T13:44:20.551064",
+    "platform": "windows"
+  },
+  {
+    "app_name": "ApplicationFrameHost",
+    "duration_seconds": 16.06,
+    "timestamp": "2026-01-08T13:44:38.651386",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 2.0,
+    "timestamp": "2026-01-08T13:44:42.697213",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 32.09,
+    "timestamp": "2026-01-08T13:45:16.846282",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 24.07,
+    "timestamp": "2026-01-08T13:45:42.952847",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:45:47.027829",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 38.14,
+    "timestamp": "2026-01-08T13:46:27.197423",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:46:31.259624",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 42.17,
+    "timestamp": "2026-01-08T13:47:15.448990",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Notepad",
+    "duration_seconds": 4.01,
+    "timestamp": "2026-01-08T13:47:21.496218",
+    "platform": "windows"
+  },
+  {
+    "app_name": "explorer",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:47:25.565647",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 2.0,
+    "timestamp": "2026-01-08T13:47:29.606629",
+    "platform": "windows"
+  },
+  {
+    "app_name": "ApplicationFrameHost",
+    "duration_seconds": 4.02,
+    "timestamp": "2026-01-08T13:47:35.668141",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 14.01,
+    "timestamp": "2026-01-08T13:47:51.702981",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 16.04,
+    "timestamp": "2026-01-08T13:48:09.755652",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 6.02,
+    "timestamp": "2026-01-08T13:48:17.806049",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 4.01,
+    "timestamp": "2026-01-08T13:48:23.846320",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:48:27.905947",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 46.2,
+    "timestamp": "2026-01-08T13:49:16.168801",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:49:20.230992",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 6.02,
+    "timestamp": "2026-01-08T13:49:28.269217",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 2.0,
+    "timestamp": "2026-01-08T13:49:32.342773",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 10.04,
+    "timestamp": "2026-01-08T13:49:44.425671",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:49:48.440444",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 2.01,
+    "timestamp": "2026-01-08T13:49:52.486188",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 4.01,
+    "timestamp": "2026-01-08T13:49:58.548062",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 12.06,
+    "timestamp": "2026-01-08T13:50:12.661603",
+    "platform": "windows"
+  },
+  {
+    "app_name": "ApplicationFrameHost",
+    "duration_seconds": 20.08,
+    "timestamp": "2026-01-08T13:50:34.819928",
+    "platform": "windows"
+  },
+  {
+    "app_name": "WhatsApp.Root",
+    "duration_seconds": 16.08,
+    "timestamp": "2026-01-08T13:50:52.977237",
+    "platform": "windows"
+  },
+  {
+    "app_name": "explorer",
+    "duration_seconds": 4.01,
+    "timestamp": "2026-01-08T13:50:59.070476",
+    "platform": "windows"
+  },
+  {
+    "app_name": "pgAdmin4",
+    "duration_seconds": 6.01,
+    "timestamp": "2026-01-08T13:51:07.163211",
+    "platform": "windows"
+  },
+  {
+    "app_name": "explorer",
+    "duration_seconds": 2.02,
+    "timestamp": "2026-01-08T13:51:11.210138",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Spotify",
+    "duration_seconds": 8.04,
+    "timestamp": "2026-01-08T13:51:21.273109",
+    "platform": "windows"
+  },
+  {
+    "app_name": "ApplicationFrameHost",
+    "duration_seconds": 2.0,
+    "timestamp": "2026-01-08T13:51:25.325800",
+    "platform": "windows"
+  },
+  {
+    "app_name": "explorer",
+    "duration_seconds": 2.0,
+    "timestamp": "2026-01-08T13:51:29.339661",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 14.06,
+    "timestamp": "2026-01-08T13:51:45.458726",
+    "platform": "windows"
+  },
+  {
+    "app_name": "Code",
+    "duration_seconds": 18.05,
+    "timestamp": "2026-01-08T13:52:05.538504",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 62.19,
+    "timestamp": "2026-01-08T13:53:09.810439",
+    "platform": "windows"
+  },
+  {
+    "app_name": "chrome",
+    "duration_seconds": 108.29,
+    "timestamp": "2026-01-08T15:37:18.954880"
+  }
+]

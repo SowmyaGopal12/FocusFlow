@@ -1,0 +1,25 @@
+how to run 
+create two terminal 
+in one 
+cd backend\
+then 
+python main.py
+
+and for the Other terminal 
+cd .\focus-flow-main\
+then 
+ npm run dev
+
+
+to add additional blocked site 
+add domain in websiteBlockingSettings.tsx
+and background.js
+
+
+Your job 
+add daily goal
+and based on that goal allot points 
+add dark screen options 
+and add App Limits Implementation
+and daily progress like github progress bar 
+Integration with calendar/todo apps
